@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T13:28:57+00:00",
+  "generated_at": "2026-11-23T16:15:24+00:00",
   "series": {
     "google_api_tokens_per_minute": {
       "layer": 1,
@@ -356,10 +356,18 @@
           "published": "2026-11-20",
           "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
           "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-11-21",
+          "value": 0.6472,
+          "published": "2026-11-21",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-11-20",
+        "latest": "2026-11-21",
         "due": false,
         "auto": true,
         "reason": "Automatisk: Silicon Data indeksside (dagligt)"
@@ -2506,10 +2514,21 @@
           "value": 89000000000.0,
           "growth_pct": 117.0,
           "auto": true
+        },
+        {
+          "ticker": "NVDA",
+          "company": "NVDA",
+          "period_end": "2026-10-31",
+          "published": "2026-11-17",
+          "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+          "metric": "nvidia_datacenter_revenue",
+          "value": 107600000000.0,
+          "growth_pct": 110.0,
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-07-31",
+        "latest": "2026-10-31",
         "due": false,
         "auto": true,
         "reason": "Automatisk: SEC earnings releases (Nvidia)"
