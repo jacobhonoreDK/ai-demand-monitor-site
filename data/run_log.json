@@ -2,12 +2,12 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-11-25T15:51:39+00:00",
+      "started_at": "2026-11-26T15:29:51+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 464,
-          "added": 13,
+          "records": 466,
+          "added": 15,
           "unchanged": 451
         },
         "openrouter_price_snapshots": {
@@ -17,11 +17,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-11-25T15:51:39+00:00",
+      "started_at": "2026-11-26T15:29:51+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,21 +31,21 @@
         }
       },
       "warnings": [],
-      "duration_s": 1.5
+      "duration_s": 2.1
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-11-25T15:51:41+00:00",
+      "started_at": "2026-11-26T15:29:54+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
           "records": 115,
-          "added": 10,
-          "unchanged": 105
+          "added": 5,
+          "unchanged": 110
         }
       },
       "warnings": [],
-      "duration_s": 1.7
+      "duration_s": 2.3
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -131,13 +131,13 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-11-25T15:51:43+00:00",
+      "started_at": "2026-11-26T15:29:56+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
           "records": 8,
-          "added": 1,
-          "unchanged": 7
+          "added": 0,
+          "unchanged": 8
         }
       },
       "warnings": [],
@@ -145,7 +145,7 @@
     }
   },
   "last_run": {
-    "at": "2026-11-25T15:51:43+00:00",
+    "at": "2026-11-26T15:29:56+00:00",
     "schedule": "daily",
     "sources": [
       "openrouter_prices",
@@ -157,11 +157,11 @@
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-11-25T15:51:43+00:00"
+      "at": "2026-11-26T15:29:56+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-11-25T15:51:44+00:00"
+      "at": "2026-11-26T15:29:57+00:00"
     }
   }
 }
