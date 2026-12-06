@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-05T14:34:23+00:00",
+      "started_at": "2026-12-06T14:34:06+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 463,
-          "added": 19,
-          "unchanged": 444
+          "records": 455,
+          "added": 5,
+          "unchanged": 450
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -21,7 +21,7 @@
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-05T14:34:23+00:00",
+      "started_at": "2026-12-06T14:34:06+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,21 +31,21 @@
         }
       },
       "warnings": [],
-      "duration_s": 2.0
+      "duration_s": 1.7
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-05T14:34:25+00:00",
+      "started_at": "2026-12-06T14:34:08+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
           "records": 105,
-          "added": 5,
-          "unchanged": 100
+          "added": 0,
+          "unchanged": 105
         }
       },
       "warnings": [],
-      "duration_s": 2.0
+      "duration_s": 2.3
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -131,7 +131,7 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-05T14:34:27+00:00",
+      "started_at": "2026-12-06T14:34:10+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
@@ -141,11 +141,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 1.4
+      "duration_s": 0.3
     }
   },
   "last_run": {
-    "at": "2026-12-05T14:34:28+00:00",
+    "at": "2026-12-06T14:34:10+00:00",
     "schedule": "daily",
     "sources": [
       "openrouter_prices",
@@ -157,11 +157,11 @@
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-05T14:34:28+00:00"
+      "at": "2026-12-06T14:34:10+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-05T14:34:29+00:00"
+      "at": "2026-12-06T14:34:11+00:00"
     }
   }
 }
