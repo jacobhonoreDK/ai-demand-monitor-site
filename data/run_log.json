@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-07T17:20:49+00:00",
+      "started_at": "2026-12-08T16:57:14+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 456,
-          "added": 14,
-          "unchanged": 442
+          "records": 466,
+          "added": 27,
+          "unchanged": 439
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -21,7 +21,7 @@
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-07T17:20:49+00:00",
+      "started_at": "2026-12-08T16:57:14+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,21 +31,21 @@
         }
       },
       "warnings": [],
-      "duration_s": 1.8
+      "duration_s": 1.9
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-07T17:20:51+00:00",
+      "started_at": "2026-12-08T16:57:16+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
-          "records": 100,
-          "added": 5,
+          "records": 105,
+          "added": 10,
           "unchanged": 95
         }
       },
       "warnings": [],
-      "duration_s": 2.4
+      "duration_s": 1.6
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -132,42 +132,37 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-07T17:20:53+00:00",
+      "started_at": "2026-12-08T16:57:18+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
-          "records": 8,
-          "added": 1,
+          "records": 9,
+          "added": 2,
           "unchanged": 7
         }
       },
       "warnings": [],
-      "duration_s": 0.6
+      "duration_s": 0.3
     }
   },
   "last_run": {
-    "at": "2026-12-07T17:20:58+00:00",
-    "schedule": "all",
+    "at": "2026-12-08T16:57:18+00:00",
+    "schedule": "daily",
     "sources": [
       "openrouter_prices",
       "twse",
       "markets",
-      "silicondata",
-      "openrouter_volume",
-      "gpu_prices",
-      "edgar",
-      "edgar_releases",
-      "fmp"
+      "silicondata"
     ]
   },
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-07T17:20:58+00:00"
+      "at": "2026-12-08T16:57:18+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-07T17:20:59+00:00"
+      "at": "2026-12-08T16:57:19+00:00"
     }
   }
 }
