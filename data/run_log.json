@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-09T19:10:59+00:00",
+      "started_at": "2026-12-10T21:05:06+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 466,
-          "added": 23,
-          "unchanged": 443
+          "records": 465,
+          "added": 17,
+          "unchanged": 448
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -21,7 +21,7 @@
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-09T19:10:59+00:00",
+      "started_at": "2026-12-10T21:05:06+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,21 +31,21 @@
         }
       },
       "warnings": [],
-      "duration_s": 2.2
+      "duration_s": 2.4
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-09T19:11:02+00:00",
+      "started_at": "2026-12-10T21:05:08+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
-          "records": 110,
+          "records": 105,
           "added": 10,
-          "unchanged": 100
+          "unchanged": 95
         }
       },
       "warnings": [],
-      "duration_s": 1.9
+      "duration_s": 2.0
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -132,21 +132,21 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-09T19:11:03+00:00",
+      "started_at": "2026-12-10T21:05:10+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
           "records": 8,
-          "added": 2,
-          "unchanged": 6
+          "added": 1,
+          "unchanged": 7
         }
       },
       "warnings": [],
-      "duration_s": 0.6
+      "duration_s": 0.7
     }
   },
   "last_run": {
-    "at": "2026-12-09T19:11:04+00:00",
+    "at": "2026-12-10T21:05:11+00:00",
     "schedule": "daily",
     "sources": [
       "openrouter_prices",
@@ -158,11 +158,11 @@
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-09T19:11:04+00:00"
+      "at": "2026-12-10T21:05:11+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-09T19:11:05+00:00"
+      "at": "2026-12-10T21:05:12+00:00"
     }
   }
 }
