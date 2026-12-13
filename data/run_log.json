@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-12T20:55:17+00:00",
+      "started_at": "2026-12-13T20:08:15+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
           "records": 457,
-          "added": 12,
-          "unchanged": 445
+          "added": 10,
+          "unchanged": 447
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -21,7 +21,7 @@
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-12T20:55:17+00:00",
+      "started_at": "2026-12-13T20:08:15+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,11 +31,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 1.2
+      "duration_s": 1.7
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-12T20:55:18+00:00",
+      "started_at": "2026-12-13T20:08:17+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
@@ -45,7 +45,7 @@
         }
       },
       "warnings": [],
-      "duration_s": 1.8
+      "duration_s": 2.4
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -132,7 +132,7 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-12T20:55:20+00:00",
+      "started_at": "2026-12-13T20:08:19+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
@@ -142,11 +142,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 0.3
+      "duration_s": 1.5
     }
   },
   "last_run": {
-    "at": "2026-12-12T20:55:20+00:00",
+    "at": "2026-12-13T20:08:21+00:00",
     "schedule": "daily",
     "sources": [
       "openrouter_prices",
@@ -158,11 +158,11 @@
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-12T20:55:20+00:00"
+      "at": "2026-12-13T20:08:21+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-12T20:55:22+00:00"
+      "at": "2026-12-13T20:08:21+00:00"
     }
   }
 }

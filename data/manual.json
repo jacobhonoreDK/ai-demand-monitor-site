@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:55:20+00:00",
+  "generated_at": "2026-12-13T20:08:21+00:00",
   "series": {
     "google_api_tokens_per_minute": {
       "layer": 1,
@@ -520,7 +520,7 @@
         {
           "metric": "sdllmtk_usd_per_mtok",
           "period_end": "2026-12-11",
-          "value": 0.8725,
+          "value": 0.8701,
           "published": "2026-12-11",
           "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
           "auto": true
