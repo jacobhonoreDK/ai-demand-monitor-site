@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:08:21+00:00",
+  "generated_at": "2026-12-14T23:01:08+00:00",
   "series": {
     "google_api_tokens_per_minute": {
       "layer": 1,
@@ -524,10 +524,26 @@
           "published": "2026-12-11",
           "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
           "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-12-12",
+          "value": 0.8881,
+          "published": "2026-12-12",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-12-13",
+          "value": 0.9039,
+          "published": "2026-12-13",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-12-11",
+        "latest": "2026-12-13",
         "due": false,
         "auto": true,
         "reason": "Automatisk: Silicon Data indeksside (dagligt)"
@@ -1842,10 +1858,21 @@
           "value": 7400000000.0,
           "growth_pct": 121.0,
           "auto": true
+        },
+        {
+          "ticker": "ORCL",
+          "company": "ORCL",
+          "period_end": "2026-11-30",
+          "published": "2026-12-14",
+          "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+          "metric": "oracle_oci_revenue",
+          "value": 10000000000.0,
+          "growth_pct": 146.0,
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-08-31",
+        "latest": "2026-11-30",
         "due": false,
         "auto": true,
         "reason": "Automatisk: SEC earnings releases (cloud_releases)"
