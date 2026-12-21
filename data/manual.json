@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:58:05+00:00",
+  "generated_at": "2026-12-21T13:20:57+00:00",
   "series": {
     "google_api_tokens_per_minute": {
       "layer": 1,
@@ -580,10 +580,18 @@
           "published": "2026-12-18",
           "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
           "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-12-19",
+          "value": 0.8879,
+          "published": "2026-12-19",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-12-18",
+        "latest": "2026-12-19",
         "due": false,
         "auto": true,
         "reason": "Automatisk: Silicon Data indeksside (dagligt)"
@@ -2193,10 +2201,18 @@
           "company": "ORCL",
           "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json",
           "auto": true
+        },
+        {
+          "period_end": "2026-11-30",
+          "value": 638000000000.0,
+          "published": "2026-12-15",
+          "company": "ORCL",
+          "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueRemainingPerformanceObligation.json",
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-08-31",
+        "latest": "2026-11-30",
         "due": false,
         "auto": true,
         "reason": "Automatisk: SEC EDGAR RPO (edgar_quarterly)"
