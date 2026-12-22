@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:20:57+00:00",
+  "generated_at": "2026-12-22T12:51:58+00:00",
   "series": {
     "google_api_tokens_per_minute": {
       "layer": 1,
@@ -588,10 +588,26 @@
           "published": "2026-12-19",
           "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
           "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-12-20",
+          "value": 0.8758,
+          "published": "2026-12-20",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
+        },
+        {
+          "metric": "sdllmtk_usd_per_mtok",
+          "period_end": "2026-12-21",
+          "value": 0.4136,
+          "published": "2026-12-21",
+          "source": "https://www.silicondata.com/products/silicon-index/llm-token-expenditure-index",
+          "auto": true
         }
       ],
       "status": {
-        "latest": "2026-12-19",
+        "latest": "2026-12-21",
         "due": false,
         "auto": true,
         "reason": "Automatisk: Silicon Data indeksside (dagligt)"
