@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-22T12:51:56+00:00",
+      "started_at": "2026-12-24T12:40:19+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 480,
+          "records": 481,
           "added": 17,
-          "unchanged": 463
+          "unchanged": 464
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -17,11 +17,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-22T12:51:56+00:00",
+      "started_at": "2026-12-24T12:40:20+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,21 +31,21 @@
         }
       },
       "warnings": [],
-      "duration_s": 0.7
+      "duration_s": 2.3
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-22T12:51:56+00:00",
+      "started_at": "2026-12-24T12:40:22+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
-          "records": 100,
-          "added": 24,
-          "unchanged": 76
+          "records": 105,
+          "added": 10,
+          "unchanged": 95
         }
       },
       "warnings": [],
-      "duration_s": 1.4
+      "duration_s": 1.6
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
@@ -132,21 +132,21 @@
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-22T12:51:58+00:00",
+      "started_at": "2026-12-24T12:40:23+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
-          "records": 9,
-          "added": 2,
+          "records": 8,
+          "added": 1,
           "unchanged": 7
         }
       },
       "warnings": [],
-      "duration_s": 0.3
+      "duration_s": 0.7
     }
   },
   "last_run": {
-    "at": "2026-12-22T12:51:58+00:00",
+    "at": "2026-12-24T12:40:24+00:00",
     "schedule": "daily",
     "sources": [
       "openrouter_prices",
@@ -158,11 +158,11 @@
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-22T12:51:58+00:00"
+      "at": "2026-12-24T12:40:24+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-22T12:51:59+00:00"
+      "at": "2026-12-24T12:40:25+00:00"
     }
   }
 }
