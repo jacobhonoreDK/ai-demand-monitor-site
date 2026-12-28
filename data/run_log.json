@@ -2,13 +2,13 @@
   "sources": {
     "openrouter_prices": {
       "source": "openrouter_prices",
-      "started_at": "2026-12-27T11:56:08+00:00",
+      "started_at": "2026-12-28T14:39:03+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_prices": {
-          "records": 487,
-          "added": 22,
-          "unchanged": 465
+          "records": 482,
+          "added": 9,
+          "unchanged": 473
         },
         "openrouter_price_snapshots": {
           "records": 1,
@@ -17,11 +17,11 @@
         }
       },
       "warnings": [],
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     "twse": {
       "source": "twse",
-      "started_at": "2026-12-27T11:56:08+00:00",
+      "started_at": "2026-12-28T14:39:03+00:00",
       "status": "ok",
       "datasets": {
         "twse_monthly_revenue": {
@@ -31,49 +31,49 @@
         }
       },
       "warnings": [],
-      "duration_s": 2.0
+      "duration_s": 1.3
     },
     "markets": {
       "source": "markets",
-      "started_at": "2026-12-27T11:56:10+00:00",
+      "started_at": "2026-12-28T14:39:04+00:00",
       "status": "ok",
       "datasets": {
         "market_prices": {
-          "records": 105,
-          "added": 0,
-          "unchanged": 105
+          "records": 100,
+          "added": 5,
+          "unchanged": 95
         }
       },
       "warnings": [],
-      "duration_s": 1.4
+      "duration_s": 2.0
     },
     "openrouter_volume": {
       "source": "openrouter_volume",
-      "started_at": "2026-12-21T13:20:53+00:00",
+      "started_at": "2026-12-28T14:39:07+00:00",
       "status": "ok",
       "datasets": {
         "openrouter_volume_by_author": {
           "records": 510,
-          "added": 10,
-          "unchanged": 500
+          "added": 14,
+          "unchanged": 496
         },
         "openrouter_volume_by_model": {
-          "records": 768,
-          "added": 768,
+          "records": 789,
+          "added": 789,
           "unchanged": 0
         }
       },
       "warnings": [],
-      "duration_s": 0.2
+      "duration_s": 0.3
     },
     "gpu_prices": {
       "source": "gpu_prices",
-      "started_at": "2026-12-21T13:20:53+00:00",
+      "started_at": "2026-12-28T14:39:07+00:00",
       "status": "warning",
       "datasets": {
         "gpu_prices": {
-          "records": 43,
-          "added": 43,
+          "records": 41,
+          "added": 41,
           "unchanged": 0
         }
       },
@@ -82,30 +82,30 @@
         "forkastet runpod H200 community (H200 NVL): 0.5 uden for [0.8, 18.0]",
         "vast: VAST_API_KEY ikke sat – Vast.ai springes over"
       ],
-      "duration_s": 1.9
+      "duration_s": 1.6
     },
     "edgar": {
       "source": "edgar",
-      "started_at": "2026-12-21T13:20:55+00:00",
+      "started_at": "2026-12-28T14:39:09+00:00",
       "status": "ok",
       "datasets": {
         "edgar_quarterly": {
           "records": 645,
-          "added": 7,
-          "unchanged": 638
+          "added": 0,
+          "unchanged": 645
         },
         "edgar_last_filing": {
           "records": 7,
-          "added": 2,
-          "unchanged": 5
+          "added": 0,
+          "unchanged": 7
         }
       },
       "warnings": [],
-      "duration_s": 1.2
+      "duration_s": 0.7
     },
     "fmp": {
       "source": "fmp",
-      "started_at": "2026-12-21T13:20:57+00:00",
+      "started_at": "2026-12-28T14:39:10+00:00",
       "status": "skipped",
       "error": "FMP_API_KEY ikke sat – FMP springes over",
       "warnings": [],
@@ -113,7 +113,7 @@
     },
     "edgar_releases": {
       "source": "edgar_releases",
-      "started_at": "2026-12-21T13:20:56+00:00",
+      "started_at": "2026-12-28T14:39:09+00:00",
       "status": "ok",
       "datasets": {
         "cloud_releases": {
@@ -122,17 +122,17 @@
           "unchanged": 0
         },
         "release_index": {
-          "records": 3,
-          "added": 3,
+          "records": 1,
+          "added": 1,
           "unchanged": 0
         }
       },
       "warnings": [],
-      "duration_s": 0.4
+      "duration_s": 0.2
     },
     "silicondata": {
       "source": "silicondata",
-      "started_at": "2026-12-27T11:56:12+00:00",
+      "started_at": "2026-12-28T14:39:06+00:00",
       "status": "ok",
       "datasets": {
         "sdllmtk_daily": {
@@ -146,23 +146,28 @@
     }
   },
   "last_run": {
-    "at": "2026-12-27T11:56:12+00:00",
-    "schedule": "daily",
+    "at": "2026-12-28T14:39:10+00:00",
+    "schedule": "all",
     "sources": [
       "openrouter_prices",
       "twse",
       "markets",
-      "silicondata"
+      "silicondata",
+      "openrouter_volume",
+      "gpu_prices",
+      "edgar",
+      "edgar_releases",
+      "fmp"
     ]
   },
   "postprocess": {
     "manual": {
       "status": "ok",
-      "at": "2026-12-27T11:56:12+00:00"
+      "at": "2026-12-28T14:39:10+00:00"
     },
     "scoring": {
       "status": "ok",
-      "at": "2026-12-27T11:56:14+00:00"
+      "at": "2026-12-28T14:39:11+00:00"
     }
   }
 }
